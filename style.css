@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 50px;
+}
+
+h1 {
+  color: #b22222;
+}
+
+form {
+  margin: 20px;
+}
+
+#preview img {
+  max-width: 300px;
+  margin-top: 20px;
+}
